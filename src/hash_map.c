@@ -211,7 +211,7 @@ void hash_save(hash* table, char *file_name){
 }
 
 char *get_hash_line(FILE *file){
-    char at = 'a';
+    int at = 'a';
     int size = 0;
     while (size == 0 && at != EOF) while ((at = fgetc(file)) != EOF && at != '\n') {
         size++;
